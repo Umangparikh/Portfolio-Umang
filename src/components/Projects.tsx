@@ -1,4 +1,4 @@
-import { ExternalLink, Github, FileText } from 'lucide-react';
+import { ExternalLink, Github} from 'lucide-react';
 
 export default function Projects() {
   const projects = [
@@ -8,8 +8,8 @@ export default function Projects() {
       tech: ['React', 'Node', 'Express', 'MongoDB', 'AWS Cognito'],
       gradient: 'from-indigo-400 to-purple-600',
       links: [
-        { label: 'GitHub', icon: Github, url: 'https://github.com/Umangparikh/cognito-react-auth' },
-        { label: 'Live Demo', icon: ExternalLink, url: 'https://cognito-react-auth.vercel.app/' },
+        { label: 'GitHub', icon: Github, url: 'https://github.com/Umangparikh/Employee-Management' },
+        { label: 'Live Demo', icon: ExternalLink, url: '#' },
       ],
     },
     {
